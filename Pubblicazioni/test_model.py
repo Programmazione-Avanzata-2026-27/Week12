@@ -10,5 +10,5 @@ print(model._grafo)
 #for collaboration in collaborations:
 #    print(collaboration)
 
-model.createGraphWithSimpleSQL()
-print(model._grafo)
+#model.createGraphWithSimpleSQL()
+#print(model._grafo)
